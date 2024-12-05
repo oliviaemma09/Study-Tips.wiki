@@ -1,12 +1,12 @@
-**# My Success Journey: Passing the PeopleCert ITIL-DSV Exam**
+My Success Journey: Passing the PeopleCert ITIL-DSV Exam
 
 The PeopleCert ITIL-DSV (Direct, Plan, and Improve) exam is a crucial milestone for IT professionals aiming to excel in IT service management. As a successful candidate, I want to share my journey, including the strategies, study resources, and insights that helped me succeed. Whether you're just starting your preparation or looking for a structured plan, this article will offer valuable guidance.
 
-**## Understanding the ITIL-DSV Exam**
+Understanding the ITIL-DSV Exam
 
 The ITIL-DSV certification is a module in the ITIL 4 Managing Professional stream. It focuses on helping candidates develop the skills to create a value-driven, customer-focused organization. The exam tests knowledge across three domains: directing, planning, and improving IT services and workflows.
 
-**## Study Resources I Used**
+**##Study Resources I Used**
 
 One of the most instrumental resources in my preparation was [PeopleCert ITIL-DSV](https://www.justcerts.com/peoplecert-certification-exams.html) Dumps from JustCerts. These dumps provided a structured way to practice real exam questions and understand the exam pattern. Here's a breakdown of the resources that helped:
 
