@@ -8,7 +8,7 @@ The ITIL-DSV certification is a module in the ITIL 4 Managing Professional strea
 
 ## Study Resources I Used
 
-One of the most instrumental resources in my preparation was [PeopleCert ITIL-DSV](https://www.justcerts.com/peoplecert-certification-exams.html) Dumps from JustCerts. These dumps provided a structured way to practice real exam questions and understand the exam pattern. Here's a breakdown of the resources that helped:
+One of the most instrumental resources in my preparation was **[PeopleCert ITIL-DSV](https://www.justcerts.com/peoplecert-certification-exams.html)** Dumps from JustCerts. These dumps provided a structured way to practice real exam questions and understand the exam pattern. Here's a breakdown of the resources that helped:
 
 ## JustCerts ITIL-DSV Practice Questions
 
